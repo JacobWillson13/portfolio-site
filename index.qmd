@@ -350,6 +350,30 @@ Tests whether the Grateful Dead's 50 most-played songs are lyrically simpler tha
 :::: {.project-grid .project-grid-wide}
 ::: {.project-card}
 ```{=html}
+<a class="project-figure lightbox" href="assets/img/projects/dk-eval.webp" data-gallery="dk-eval" data-description="Cost per question against key-fact score for 14 setups with 95% confidence intervals: local models at $0 on the left, Vertex AI models on a log cost scale.">
+  <img src="assets/img/projects/dk-eval.webp" alt="Scatter of cost per question versus key-fact score: Hydrogen in agent mode scores 97 to 99 percent at about 60 cents per question, single-search setups score 43.5 to 64.4 percent, and local setups cost nothing and score 39.1 to 70.2 percent" width="1400" height="788" loading="lazy">
+  <span class="figure-count">4 figures</span>
+</a>
+<a class="lightbox" href="assets/img/projects/dk-eval-reranker.webp" data-gallery="dk-eval" data-description="Hit@5 by search method: the shipped cross-encoder reranker erases Gemini's embedding advantage, and rank fusion restores it at a fraction of the latency." hidden aria-hidden="true"></a>
+<a class="lightbox" href="assets/img/projects/dk-eval-evidence.webp" data-gallery="dk-eval" data-description="Share of gold key facts whose evidence each setup retrieved: strong agents find all of it, single-search mode finds under half." hidden aria-hidden="true"></a>
+<a class="lightbox" href="assets/img/projects/dk-eval-turns.webp" data-gallery="dk-eval" data-description="Turn caps: six agent turns score as well as 40, and prompt caching cuts cost at every cap." hidden aria-hidden="true"></a>
+```
+
+<p class="project-type">RAG · LLM evaluation · Search systems</p>
+
+### Deployable Knowledge: What Moves RAG Quality
+
+A 674-run evaluation of Deployable Knowledge, an open-source document question-answering app, across local and Vertex AI models in single-search and agent modes, with a hand-validated LLM judge, a 36,344-search retrieval bench, and a tested 13-patch series.
+
+<div class="project-result"><span>Key finding</span><strong>How the app searched mattered more than which model answered. Hydrogen agents reached 97 to 99% at about $0.60 per question; the app's shipped reranker cut Gemini Hit@5 by 11.7 points, and fixing a prompt-caching bug cut agent cost 63%.</strong></div>
+
+<p class="project-tools">Python · TypeScript · Vertex AI · Gemma 4 · SQLite FTS5 · Bootstrap CIs</p>
+
+[View repository →](https://github.com/JacobWillson13/deployable-knowledge-eval)
+:::
+
+::: {.project-card}
+```{=html}
 <a class="project-figure lightbox" href="assets/img/projects/dgx-spark.webp" data-gallery="dgx-spark" data-description="Cluster topology: a laptop and 10 GbE switch for management, two DGX Sparks joined by a direct ConnectX-7 link at 196 Gb/s.">
   <img src="assets/img/projects/dgx-spark.webp" alt="Cluster topology diagram: a laptop and management switch connect to spark1 and spark2, which are joined by a direct ConnectX-7 200 GbE link over two PCIe paths at 196 Gb/s, beside a hardware table" width="1400" height="747" loading="lazy">
   <span class="figure-count">4 figures</span>
